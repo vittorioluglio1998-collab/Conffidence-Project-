@@ -1,0 +1,533 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red212\green212\blue212;\red113\green192\blue131;
+\red109\green115\blue120;\red167\green197\blue152;\red183\green111\blue247;\red54\green192\blue160;\red246\green124\blue48;
+\red163\green79\blue131;}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c86275\c86275\c86275;\cssrgb\c50588\c78824\c58431;
+\cssrgb\c50196\c52549\c54510;\cssrgb\c70980\c80784\c65882;\cssrgb\c77255\c54118\c97647;\cssrgb\c23922\c78824\c69020;\cssrgb\c98039\c56471\c24314;
+\cssrgb\c70588\c40000\c58431;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww28600\viewh15140\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 html\cf5 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf7 \strokec7 "es"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf7 \strokec7 "UTF-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \strokec5 Estrategia y Asistente IA | Conffidence Medical\cf6 \strokec6 </\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdn.jsdelivr.net/npm/chart.js"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap"\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "stylesheet"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 body\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf9 \strokec9 'Lato'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #f8fafc\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Slate 50 */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #334155\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Slate 700 */\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 h1\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 h2\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 h3\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 h4\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 h5\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 .font-poppins\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf9 \strokec9 'Poppins'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf10 \strokec10 /* Custom Colors based on Conffidence Medical Brand */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .text-navy\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 color:\cf5 \strokec5  #1e3a8a\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \strokec5  \cf10 \strokec10 /* Blue 900 */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .bg-navy\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 background-color:\cf5 \strokec5  #1e3a8a\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .border-navy\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 border-color:\cf5 \strokec5  #1e3a8a\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf2 \strokec2 .text-gold\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 color:\cf5 \strokec5  #d97706\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \strokec5  \cf10 \strokec10 /* Amber 600 */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .bg-gold\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 background-color:\cf5 \strokec5  #d97706\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .border-gold\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 border-color:\cf5 \strokec5  #d97706\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .chart-container\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf11 \strokec11 100%\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-width:\cf5 \strokec5  \cf11 \strokec11 800px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-left:\cf5 \strokec5  \cf7 \strokec7 auto\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-right:\cf5 \strokec5  \cf7 \strokec7 auto\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf11 \strokec11 40vh\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 min-height:\cf5 \strokec5  \cf11 \strokec11 320px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-height:\cf5 \strokec5  \cf11 \strokec11 400px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .tab-section\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 fadeIn\cf5 \strokec5  \cf11 \strokec11 0.4s\cf5 \strokec5  \cf7 \strokec7 cubic-bezier(\cf11 \strokec11 0.4\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 0\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 0.2\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 1\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 forwards\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf11 \strokec11 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .tab-section.active\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 block\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 fadeIn\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 from\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf11 \strokec11 0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf11 \strokec11 10px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 to\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf11 \strokec11 1\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf11 \strokec11 0\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf2 \strokec2 .nav-btn\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf11 \strokec11 0.3s\cf5 \strokec5  \cf7 \strokec7 ease\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-left:\cf5 \strokec5  \cf11 \strokec11 3px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 transparent\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .nav-btn.active\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #1e3a8a\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf11 \strokec11 600\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-left:\cf5 \strokec5  \cf11 \strokec11 3px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #d97706\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #f1f5f9\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Slate 100 */\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .clinic-card\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #FFFFFF\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf11 \strokec11 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #e2e8f0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf11 \strokec11 0\cf5 \strokec5  \cf11 \strokec11 4px\cf5 \strokec5  \cf11 \strokec11 20px\cf5 \strokec5  \cf11 \strokec11 -2px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf11 \strokec11 30\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 58\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 138\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 0.05\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf10 \strokec10 /* Custom Buttons & Inputs */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-primary\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #1e3a8a\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #FFFFFF\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf11 \strokec11 0.3s\cf5 \strokec5  \cf7 \strokec7 ease\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-primary:hover\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 background-color:\cf5 \strokec5  #172554\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf11 \strokec11 0\cf5 \strokec5  \cf11 \strokec11 4px\cf5 \strokec5  \cf11 \strokec11 12px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf11 \strokec11 30\cf8 \strokec8 ,\cf11 \strokec11 58\cf8 \strokec8 ,\cf11 \strokec11 138\cf8 \strokec8 ,\cf11 \strokec11 0.2\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf2 \strokec2 .input-styled\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #ffffff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf11 \strokec11 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #cbd5e1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf11 \strokec11 0.3s\cf5 \strokec5  \cf7 \strokec7 ease\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .input-styled:focus\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-color:\cf5 \strokec5  #d97706\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 outline:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf11 \strokec11 0\cf5 \strokec5  \cf11 \strokec11 0\cf5 \strokec5  \cf11 \strokec11 0\cf5 \strokec5  \cf11 \strokec11 3px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf11 \strokec11 217\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 119\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 6\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 0.15\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf10 \strokec10 /* Custom Scrollbar for UI */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .hide-scrollbar::-webkit-scrollbar\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .hide-scrollbar\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 -ms-overflow-style:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 scrollbar-width:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 body\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-screen flex flex-col md:flex-row overflow-hidden antialiased selection:bg-blue-100 selection:text-blue-900"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 nav\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-full md:w-72 bg-white border-r border-slate-200 flex-shrink-0 z-20 flex flex-col h-auto md:h-full shadow-sm"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "p-8 pb-6 border-b border-slate-100"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-poppins font-bold text-navy tracking-tight leading-tight"\cf6 \strokec6 >\cf5 \strokec5 Conffidence \cf6 \strokec6 <\cf2 \strokec2 br\cf6 \strokec6 >\cf5 \strokec5 Medical\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-[11px] font-bold text-gold uppercase tracking-[0.15em] mt-3"\cf6 \strokec6 >\cf5 \strokec5 Estrategia 2026\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex-1 flex md:flex-col px-4 py-4 gap-2 overflow-x-auto md:overflow-x-visible md:overflow-y-auto hide-scrollbar"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-estrategia"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-btn active flex-shrink-0 text-left px-5 py-3 text-sm text-slate-500 hover:text-navy hover:bg-slate-50 rounded-r-lg whitespace-nowrap md:whitespace-normal"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 Visi\'f3n Estrat\'e9gica\cb1 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-mercado"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-btn flex-shrink-0 text-left px-5 py-3 text-sm text-slate-500 hover:text-navy hover:bg-slate-50 rounded-r-lg whitespace-nowrap md:whitespace-normal"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 Datos de Mercado\cb1 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-competencia"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-btn flex-shrink-0 text-left px-5 py-3 text-sm text-slate-500 hover:text-navy hover:bg-slate-50 rounded-r-lg whitespace-nowrap md:whitespace-normal"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 Mapeo Competitivo\cb1 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-ecosistema"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-btn flex-shrink-0 text-left px-5 py-3 text-sm text-slate-500 hover:text-navy hover:bg-slate-50 rounded-r-lg whitespace-nowrap md:whitespace-normal"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 Ecosistema Digital\cb1 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "md:mt-6 md:mb-2 border-t border-slate-200 hidden md:block w-12 mx-5"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-ia"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-btn flex-shrink-0 text-left px-5 py-3 text-sm font-medium text-navy hover:bg-blue-50 rounded-r-lg whitespace-nowrap md:whitespace-normal flex items-center justify-between border-l-3 border-transparent"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 Asistente IA\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold text-lg leading-none"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 nav\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 main\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex-1 overflow-y-auto p-6 md:p-12 lg:p-16 relative bg-slate-50"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 <!-- SECTION 1: ESTRATEGIA (UVP) -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 section\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "sec-estrategia"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "tab-section active max-w-5xl mx-auto pb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-14 text-center md:text-left"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-4xl md:text-5xl font-poppins font-bold text-navy mb-6 leading-tight"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     Potencia tu Rendimiento,\cf6 \strokec6 <\cf2 \strokec2 br\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold"\cf6 \strokec6 >\cf5 \strokec5 Recupera tu Confianza.\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg text-slate-600 leading-relaxed max-w-3xl font-light"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     Conffidence Medical opera en una intersecci\'f3n de alto valor. Nuestra estrategia comunicacional debe reflejar este estatus h\'edbrido: la excelencia en la \cf6 \strokec6 <\cf2 \strokec2 strong\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-semibold text-navy"\cf6 \strokec6 >\cf5 \strokec5 certificaci\'f3n aeron\'e1utica\cf6 \strokec6 </\cf2 \strokec2 strong\cf6 \strokec6 >\cf5 \strokec5  unida a la vanguardia en \cf6 \strokec6 <\cf2 \strokec2 strong\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-semibold text-navy"\cf6 \strokec6 >\cf5 \strokec5 medicina capilar y regenerativa\cf6 \strokec6 </\cf2 \strokec2 strong\cf6 \strokec6 >\cf5 \strokec5 .\cb1 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 md:grid-cols-3 gap-6 mb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Card 1 -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8 flex flex-col h-full relative overflow-hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "absolute top-0 left-0 w-full h-1 bg-navy"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl mb-4 text-navy"\cf6 \strokec6 ><\cf2 \strokec2 i\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "fa-solid fa-plane-departure"\cf6 \strokec6 ></\cf2 \strokec2 i\cf6 \strokec6 >\cf5 \strokec5  \uc0\u55357 \u57067 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl font-poppins font-semibold text-navy mb-2"\cf6 \strokec6 >\cf5 \strokec5 Medicina Aeron\'e1utica\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-slate-500 text-sm mb-6 flex-grow"\cf6 \strokec6 >\cf5 \strokec5 Certificados m\'e9dicos clase 1, 2, 3 y LAPL. Soluci\'f3n integral sin demoras para tripulaciones.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 ul\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-slate-600 space-y-3"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 li\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold mr-2"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  Enfoque B2B / Corporativo\cf6 \strokec6 </\cf2 \strokec2 li\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 li\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold mr-2"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  Relaci\'f3n con Sindicatos\cf6 \strokec6 </\cf2 \strokec2 li\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 ul\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Card 2 -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8 flex flex-col h-full relative overflow-hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "absolute top-0 left-0 w-full h-1 bg-gold"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl mb-4"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u55358 \u56705 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl font-poppins font-semibold text-navy mb-2"\cf6 \strokec6 >\cf5 \strokec5 Trasplante Capilar\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-slate-500 text-sm mb-6 flex-grow"\cf6 \strokec6 >\cf5 \strokec5 T\'e9cnica FUE Zafiro apoyada por tratamientos regenerativos de alta efectividad.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 ul\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-slate-600 space-y-3"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 li\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold mr-2"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  Enfoque B2C / Est\'e9tico\cf6 \strokec6 </\cf2 \strokec2 li\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 li\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold mr-2"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  Alto impacto visual (RRSS)\cf6 \strokec6 </\cf2 \strokec2 li\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 ul\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Card 3 -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8 flex flex-col h-full relative overflow-hidden bg-navy text-white"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "absolute top-0 left-0 w-full h-1 bg-white"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl mb-4"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u55358 \u56812 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl font-poppins font-semibold text-white mb-2"\cf6 \strokec6 >\cf5 \strokec5 Biohacking & Longevidad\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-slate-300 text-sm mb-6 flex-grow"\cf6 \strokec6 >\cf5 \strokec5 Hipoxia intermitente y an\'e1lisis del exoma (WES) para un rendimiento humano \'f3ptimo.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 ul\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-slate-200 space-y-3"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 li\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold mr-2"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  Cross-selling de alto valor\cf6 \strokec6 </\cf2 \strokec2 li\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 li\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 ><\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-gold mr-2"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5  Posicionamiento Premium\cf6 \strokec6 </\cf2 \strokec2 li\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 ul\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 section\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 <!-- SECTION 2: DATOS DE MERCADO -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 section\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "sec-mercado"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "tab-section max-w-5xl mx-auto pb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-4xl font-poppins font-bold text-navy mb-4"\cf6 \strokec6 >\cf5 \strokec5 An\'e1lisis de Audiencia\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-slate-600"\cf6 \strokec6 >\cf5 \strokec5 Distribuci\'f3n estrat\'e9gica del volumen de negocio y proyecciones de captaci\'f3n digital.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-poppins font-semibold text-navy mb-1"\cf6 \strokec6 >\cf5 \strokec5 Crecimiento de Demanda (Madrid)\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-[11px] uppercase tracking-wider text-slate-400 mb-6 font-bold"\cf6 \strokec6 >\cf5 \strokec5 B\'fasquedas Anuales Proyectadas\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "chart-container"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 canvas\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "marketChart"\cf6 \strokec6 ></\cf2 \strokec2 canvas\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-poppins font-semibold text-navy mb-1"\cf6 \strokec6 >\cf5 \strokec5 Distribuci\'f3n del P\'fablico Objetivo\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-[11px] uppercase tracking-wider text-slate-400 mb-6 font-bold"\cf6 \strokec6 >\cf5 \strokec5 Segmentaci\'f3n de la Inversi\'f3n en Ads\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "chart-container"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 canvas\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "audienceChart"\cf6 \strokec6 ></\cf2 \strokec2 canvas\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 section\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 <!-- SECTION 3: COMPETENCIA -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 section\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "sec-competencia"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "tab-section max-w-5xl mx-auto pb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-4xl font-poppins font-bold text-navy mb-4"\cf6 \strokec6 >\cf5 \strokec5 Mapeo Competitivo\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-slate-600"\cf6 \strokec6 >\cf5 \strokec5 Posicionamiento frente al mercado madrile\'f1o de cl\'ednicas est\'e9ticas y centros m\'e9dicos.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8 mb-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "chart-container"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "height: 50vh;"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 canvas\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "scatterChart"\cf6 \strokec6 ></\cf2 \strokec2 canvas\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-blue-50 border-l-4 border-navy p-6 rounded-r-lg"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h4\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-poppins font-semibold text-navy mb-2"\cf6 \strokec6 >\cf5 \strokec5 La Estrategia del "Oc\'e9ano Azul"\cf6 \strokec6 </\cf2 \strokec2 h4\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-slate-600"\cf6 \strokec6 >\cf5 \strokec5 Conffidence Medical se aleja de la guerra de precios de las "cl\'ednicas low-cost" turcas o franquicias, posicion\'e1ndose en el cuadrante superior derecho: \cf6 \strokec6 <\cf2 \strokec2 strong\cf6 \strokec6 >\cf5 \strokec5 M\'e1xima Tecnolog\'eda M\'e9dica + Enfoque en el Rendimiento y Prevenci\'f3n (Biohacking)\cf6 \strokec6 </\cf2 \strokec2 strong\cf6 \strokec6 >\cf5 \strokec5 .\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 section\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 <!-- SECTION 4: ECOSISTEMA -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 section\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "sec-ecosistema"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "tab-section max-w-5xl mx-auto pb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-4xl font-poppins font-bold text-navy mb-4"\cf6 \strokec6 >\cf5 \strokec5 Ecosistema Digital Bipartito\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-slate-600"\cf6 \strokec6 >\cf5 \strokec5 Dos embudos paralelos dise\'f1ados para captar a diferentes arquetipos de pacientes sin diluir la marca.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Funnel 1 -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white border border-slate-200 p-8 rounded-xl relative shadow-sm"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "absolute top-0 left-0 w-full h-1 bg-gold"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-poppins font-semibold text-navy text-xl mb-1 text-center"\cf6 \strokec6 >\cf5 \strokec5 B2C: Est\'e9tica Capilar & Longevidad\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-[10px] text-slate-400 mb-8 text-center uppercase tracking-widest font-bold"\cf6 \strokec6 >\cf5 \strokec5 Instagram / TikTok / Facebook Ads\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex flex-col gap-4 relative"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-slate-50 border border-slate-200 p-4 rounded-lg text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-semibold text-navy"\cf6 \strokec6 >\cf5 \strokec5 Captaci\'f3n Visual\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs text-slate-500 mt-1"\cf6 \strokec6 >\cf5 \strokec5 Reels educativos, casos de \'e9xito (Antes/Despu\'e9s), LifeStyle.\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center text-gold text-xl"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u8595 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-slate-50 border border-slate-200 p-4 rounded-lg text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-semibold text-navy"\cf6 \strokec6 >\cf5 \strokec5 Nutrici\'f3n (Retargeting)\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs text-slate-500 mt-1"\cf6 \strokec6 >\cf5 \strokec5 Dra. Valdecantos explicando la ciencia detr\'e1s de los Exosomas.\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center text-gold text-xl"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u8595 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gold text-white p-4 rounded-lg text-center font-semibold shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             Consulta Valoraci\'f3n Capilar\cb1 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Funnel 2 -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-navy p-8 rounded-xl relative text-white shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-poppins font-semibold text-white text-xl mb-1 text-center"\cf6 \strokec6 >\cf5 \strokec5 B2B: Aeron\'e1utica & Rendimiento\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-[10px] text-blue-200 mb-8 text-center uppercase tracking-widest font-bold"\cf6 \strokec6 >\cf5 \strokec5 LinkedIn / SEO / Relaciones P\'fablicas\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex flex-col gap-4 relative"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-[#172554] border border-blue-800 p-4 rounded-lg text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-semibold text-white"\cf6 \strokec6 >\cf5 \strokec5 Autoridad Cl\'ednica\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs text-blue-200 mt-1"\cf6 \strokec6 >\cf5 \strokec5 Art\'edculos sobre fatiga de vuelo, jet lag y normativa AESA.\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center text-gold text-xl"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u8595 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-[#172554] border border-blue-800 p-4 rounded-lg text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-semibold text-white"\cf6 \strokec6 >\cf5 \strokec5 Social Selling B2B\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs text-blue-200 mt-1"\cf6 \strokec6 >\cf5 \strokec5 Contacto con Jefes de Operaciones, Sindicatos y Escuelas (ATO).\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center text-gold text-xl"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u8595 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white text-navy p-4 rounded-lg text-center font-bold shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             Acuerdos Marco & Certificados\cb1 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 section\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 <!-- SECTION 5: ASISTENTE IA (SIMULADO PARA DEMOSTRACI\'d3N) -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 section\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "sec-ia"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "tab-section max-w-5xl mx-auto pb-12"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-12 bg-navy p-8 rounded-xl text-white shadow-lg relative overflow-hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "absolute -right-10 -top-10 text-[150px] text-white opacity-5"\cf6 \strokec6 >\cf5 \strokec5 \uc0\u10022 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl md:text-4xl font-poppins font-bold mb-4 relative z-10"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     Asistente Inteligente CRM\cb1 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-blue-100 max-w-2xl text-sm md:text-base relative z-10"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     Esta herramienta de demostraci\'f3n simula las capacidades de integraci\'f3n de IA para tu cl\'ednica. Genera conceptos estrat\'e9gicos y redacta contenidos con la "personalidad" m\'e9dica y elegante de Conffidence Medical en segundos.\cb1 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 lg:grid-cols-2 gap-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Herramienta 1: Generador de Ideas -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8 flex flex-col relative border-t-4 border-t-gold"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl font-poppins font-semibold text-navy mb-6"\cf6 \strokec6 >\cf5 \strokec5 Inspiraci\'f3n de Contenidos\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2"\cf6 \strokec6 >\cf5 \strokec5 Unidad de Negocio / Paciente\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 select\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-target"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "input-styled w-full rounded-lg p-3 mb-6 text-sm text-slate-700 cursor-pointer"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "Pilotos Comerciales (Aeron\'e1utica)"\cf6 \strokec6 >\cf5 \strokec5 Pilotos Comerciales (Renovaci\'f3n M\'e9dica & Fatiga)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "Pacientes Trasplante Capilar"\cf6 \strokec6 >\cf5 \strokec5 Est\'e9tica Masculina (Trasplante Capilar FUE)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "Ejecutivos Biohacking"\cf6 \strokec6 >\cf5 \strokec5 Ejecutivos & Atletas (Hipoxia y Gen\'e9tica)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 select\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-generate-ideas"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-full btn-primary py-3 px-6 rounded-lg text-sm font-semibold tracking-wide flex justify-center items-center gap-2"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 Generar Conceptos Estrat\'e9gicos\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf10 \strokec10 <!-- Loading State -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-ideas-loading"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-8 text-center hidden flex-col items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 svg\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "animate-spin h-8 w-8 text-gold mb-3"\cf5 \strokec5  \cf4 \strokec4 xmlns\cf6 \strokec6 =\cf7 \strokec7 "http://www.w3.org/2000/svg"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "none"\cf5 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf7 \strokec7 "0 0 24 24"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 circle\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "opacity-25"\cf5 \strokec5  \cf4 \strokec4 cx\cf6 \strokec6 =\cf7 \strokec7 "12"\cf5 \strokec5  \cf4 \strokec4 cy\cf6 \strokec6 =\cf7 \strokec7 "12"\cf5 \strokec5  \cf4 \strokec4 r\cf6 \strokec6 =\cf7 \strokec7 "10"\cf5 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf7 \strokec7 "4"\cf6 \strokec6 ></\cf2 \strokec2 circle\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "opacity-75"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"\cf6 \strokec6 ></\cf2 \strokec2 path\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 svg\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-navy font-medium animate-pulse"\cf6 \strokec6 >\cf5 \strokec5 Analizando tendencias del sector...\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf10 \strokec10 <!-- Output Area -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-ideas-output"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-8 p-5 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-700 whitespace-pre-wrap hidden flex-grow overflow-y-auto max-h-[350px] shadow-inner leading-relaxed"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Herramienta 2: Redactor de Captions -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "clinic-card rounded-xl p-8 flex flex-col relative border-t-4 border-t-navy"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl font-poppins font-semibold text-navy mb-6"\cf6 \strokec6 >\cf5 \strokec5 Redacci\'f3n de Publicaciones (Copywriting)\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2"\cf6 \strokec6 >\cf5 \strokec5 \'bfDe qu\'e9 trata la publicaci\'f3n?\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "text"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-topic"\cf5 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf7 \strokec7 "Ej: Los beneficios de la c\'e1mara de hipoxia..."\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "input-styled w-full rounded-lg p-3 mb-5 text-sm text-slate-700"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2"\cf6 \strokec6 >\cf5 \strokec5 Red Social / Tono\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 select\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-tone"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "input-styled w-full rounded-lg p-3 mb-6 text-sm text-slate-700 cursor-pointer"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "LinkedIn Profesional"\cf6 \strokec6 >\cf5 \strokec5 LinkedIn (Corporativo, Cient\'edfico, Autoridad B2B)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 option\cf5 \strokec5  \cf4 \strokec4 value\cf6 \strokec6 =\cf7 \strokec7 "Instagram Cl\'ednico"\cf6 \strokec6 >\cf5 \strokec5 Instagram (Cercano, Visual, Orientado a Pacientes)\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 select\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "btn-write-caption"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-full btn-primary py-3 px-6 rounded-lg text-sm font-semibold tracking-wide flex justify-center items-center gap-2"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 Redactar Texto Cl\'ednico\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf10 \strokec10 <!-- Loading State -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-caption-loading"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-8 text-center hidden flex-col items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 svg\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "animate-spin h-8 w-8 text-navy mb-3"\cf5 \strokec5  \cf4 \strokec4 xmlns\cf6 \strokec6 =\cf7 \strokec7 "http://www.w3.org/2000/svg"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "none"\cf5 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf7 \strokec7 "0 0 24 24"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 circle\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "opacity-25"\cf5 \strokec5  \cf4 \strokec4 cx\cf6 \strokec6 =\cf7 \strokec7 "12"\cf5 \strokec5  \cf4 \strokec4 cy\cf6 \strokec6 =\cf7 \strokec7 "12"\cf5 \strokec5  \cf4 \strokec4 r\cf6 \strokec6 =\cf7 \strokec7 "10"\cf5 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf7 \strokec7 "4"\cf6 \strokec6 ></\cf2 \strokec2 circle\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "opacity-75"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"\cf6 \strokec6 ></\cf2 \strokec2 path\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 svg\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-navy font-medium animate-pulse"\cf6 \strokec6 >\cf5 \strokec5 Redactando con rigor cient\'edfico...\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf10 \strokec10 <!-- Output Area -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ia-caption-output"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-8 p-5 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-700 whitespace-pre-wrap hidden flex-grow overflow-y-auto max-h-[350px] shadow-inner leading-relaxed"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 section\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 main\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf10 \strokec10 // --- 1. CHART INITIALIZATION & CONFIGURATION ---\cf5 \cb1 \strokec5 \
+\cb3         \cf13 \strokec13 Chart\cf8 \strokec8 .\cf5 \strokec5 defaults\cf8 \strokec8 .\cf5 \strokec5 font\cf8 \strokec8 .\cf5 \strokec5 family \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "'Lato', sans-serif"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf13 \strokec13 Chart\cf8 \strokec8 .\cf5 \strokec5 defaults\cf8 \strokec8 .\cf5 \strokec5 color \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "#64748b"\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 // Slate 500\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  chartsInitialized \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 false\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  marketChartInstance\cf8 \strokec8 ,\cf5 \strokec5  audienceChartInstance\cf8 \strokec8 ,\cf5 \strokec5  scatterChartInstance\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  initCharts \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 chartsInitialized\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 // Bar Chart: Growth\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  marketCtx \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'marketChart'\cf8 \strokec8 ).\cf5 \strokec5 getContext\cf8 \strokec8 (\cf9 \strokec9 '2d'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             marketChartInstance \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Chart\cf8 \strokec8 (\cf5 \strokec5 marketCtx\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 type\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'bar'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     labels\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf9 \strokec9 'Certificados AESA'\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 'Injertos FUE'\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 'Longevidad (IHT)'\cf8 \strokec8 ],\cf5 \cb1 \strokec5 \
+\cb3                     datasets\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \{\cf5 \strokec5  label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'B\'fasquedas 2024'\cf8 \strokec8 ,\cf5 \strokec5  data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf14 \strokec14 8500\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 15000\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 3200\cf8 \strokec8 ],\cf5 \strokec5  backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#94a3b8'\cf8 \strokec8 ,\cf5 \strokec5  borderRadius\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 4\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \{\cf5 \strokec5  label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Proyecci\'f3n 2026'\cf8 \strokec8 ,\cf5 \strokec5  data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf14 \strokec14 11000\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 19500\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 8500\cf8 \strokec8 ],\cf5 \strokec5  backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#1e3a8a'\cf8 \strokec8 ,\cf5 \strokec5  borderRadius\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 4\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 ]\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                 options\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  responsive\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \strokec5  maintainAspectRatio\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 false\cf8 \strokec8 ,\cf5 \strokec5  scales\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  y\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  beginAtZero\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 // Doughnut Chart: Audience\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  audienceCtx \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'audienceChart'\cf8 \strokec8 ).\cf5 \strokec5 getContext\cf8 \strokec8 (\cf9 \strokec9 '2d'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             audienceChartInstance \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Chart\cf8 \strokec8 (\cf5 \strokec5 audienceCtx\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 type\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'doughnut'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     labels\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf9 \strokec9 'Pilotos/Tripulaci\'f3n'\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 'Pacientes Capilares'\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 'Atletas/Ejecutivos'\cf8 \strokec8 ],\cf5 \cb1 \strokec5 \
+\cb3                     datasets\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \cb1 \strokec5 \
+\cb3                         data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf14 \strokec14 40\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 45\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 15\cf8 \strokec8 ],\cf5 \cb1 \strokec5 \
+\cb3                         backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf9 \strokec9 '#1e3a8a'\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 '#d97706'\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 '#38bdf8'\cf8 \strokec8 ],\cf5 \cb1 \strokec5 \
+\cb3                         borderWidth\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 2\cf8 \strokec8 ,\cf5 \strokec5  borderColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#ffffff'\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}]\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                 options\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  responsive\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \strokec5  maintainAspectRatio\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 false\cf8 \strokec8 ,\cf5 \strokec5  cutout\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '65%'\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 // Scatter Chart: Competitors\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  scatterCtx \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'scatterChart'\cf8 \strokec8 ).\cf5 \strokec5 getContext\cf8 \strokec8 (\cf9 \strokec9 '2d'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             scatterChartInstance \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Chart\cf8 \strokec8 (\cf5 \strokec5 scatterCtx\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 type\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'bubble'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     datasets\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \{\cf5 \strokec5  label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Conffidence Medical'\cf8 \strokec8 ,\cf5 \strokec5  data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  x\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 9.5\cf8 \strokec8 ,\cf5 \strokec5  y\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 9.0\cf8 \strokec8 ,\cf5 \strokec5  r\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 15\cf5 \strokec5  \cf8 \strokec8 \}],\cf5 \strokec5  backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#d97706'\cf8 \strokec8 ,\cf5 \strokec5  borderColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#fff'\cf8 \strokec8 ,\cf5 \strokec5  borderWidth\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 2\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \{\cf5 \strokec5  label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Franquicias Capilares'\cf8 \strokec8 ,\cf5 \strokec5  data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  x\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 4\cf8 \strokec8 ,\cf5 \strokec5  y\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 3\cf8 \strokec8 ,\cf5 \strokec5  r\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 10\cf5 \strokec5  \cf8 \strokec8 \}],\cf5 \strokec5  backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#94a3b8'\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \{\cf5 \strokec5  label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Cl\'ednicas Est\'e9ticas Gen\'e9ricas'\cf8 \strokec8 ,\cf5 \strokec5  data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  x\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 6\cf8 \strokec8 ,\cf5 \strokec5  y\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 5\cf8 \strokec8 ,\cf5 \strokec5  r\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 8\cf5 \strokec5  \cf8 \strokec8 \}],\cf5 \strokec5  backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#cbd5e1'\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \{\cf5 \strokec5  label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'CMA (Centros M\'e9dicos Aeron\'e1uticos)'\cf8 \strokec8 ,\cf5 \strokec5  data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  x\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 8\cf8 \strokec8 ,\cf5 \strokec5  y\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 2\cf8 \strokec8 ,\cf5 \strokec5  r\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 12\cf5 \strokec5  \cf8 \strokec8 \}],\cf5 \strokec5  backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 '#1e3a8a'\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 ]\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                 options\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     responsive\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \strokec5  maintainAspectRatio\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 false\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     scales\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         x\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  title\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  display\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \strokec5  text\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Rigor Cl\'ednico & Especializaci\'f3n M\'e9dica'\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \strokec5  min\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ,\cf5 \strokec5  max\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 10\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                         y\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  title\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  display\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \strokec5  text\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Posicionamiento Premium / Rendimiento'\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \strokec5  min\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ,\cf5 \strokec5  max\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 10\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3             chartsInitialized \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- 2. NAVIGATION LOGIC (SPA) ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  switchTab \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 tabId\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 '.tab-section'\cf8 \strokec8 ).\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 sec \cf8 \strokec8 =>\cf5 \strokec5  sec\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'active'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'sec-'\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  tabId\cf8 \strokec8 ).\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'active'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 '.nav-btn'\cf8 \strokec8 ).\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 btn \cf8 \strokec8 =>\cf5 \strokec5  btn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'active'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-'\cf5 \strokec5  \cf8 \strokec8 +\cf5 \strokec5  tabId\cf8 \strokec8 ).\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'active'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 // Initialize charts only when their tab is visited to ensure correct sizing\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 tabId \cf8 \strokec8 ===\cf5 \strokec5  \cf9 \strokec9 'mercado'\cf5 \strokec5  \cf8 \strokec8 ||\cf5 \strokec5  tabId \cf8 \strokec8 ===\cf5 \strokec5  \cf9 \strokec9 'competencia'\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 chartsInitialized\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     initCharts\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     marketChartInstance\cf8 \strokec8 ?.\cf5 \strokec5 update\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     audienceChartInstance\cf8 \strokec8 ?.\cf5 \strokec5 update\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     scatterChartInstance\cf8 \strokec8 ?.\cf5 \strokec5 update\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-estrategia'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  switchTab\cf8 \strokec8 (\cf9 \strokec9 'estrategia'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-mercado'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  switchTab\cf8 \strokec8 (\cf9 \strokec9 'mercado'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-competencia'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  switchTab\cf8 \strokec8 (\cf9 \strokec9 'competencia'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-ecosistema'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  switchTab\cf8 \strokec8 (\cf9 \strokec9 'ecosistema'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-ia'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  switchTab\cf8 \strokec8 (\cf9 \strokec9 'ia'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\
+\
+\cb3         \cf10 \strokec10 // --- 3. MODO DEMOSTRACI\'d3N: MOTOR DE INTELIGENCIA ARTIFICIAL SIMULADO ---\cf5 \cb1 \strokec5 \
+\cb3         \cf10 \strokec10 // Esta funci\'f3n reemplaza la API Key y garantiza que la demo funcione SIEMPRE para el cliente.\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 async\cf5 \strokec5  \cf12 \strokec12 function\cf5 \strokec5  simulateAIResponse\cf8 \strokec8 (\cf5 \strokec5 type\cf8 \strokec8 ,\cf5 \strokec5  param1\cf8 \strokec8 ,\cf5 \strokec5  param2\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 return\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Promise\cf8 \strokec8 ((\cf5 \strokec5 resolve\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 let\cf5 \strokec5  response \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ""\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 type \cf8 \strokec8 ===\cf5 \strokec5  \cf9 \strokec9 'ideas'\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf10 \strokec10 // Generar Ideas basadas en el target seleccionado\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 param1\cf8 \strokec8 .\cf5 \strokec5 includes\cf8 \strokec8 (\cf9 \strokec9 'Pilotos'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             response \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "<strong>\uc0\u55356 \u57263  Concepto 1: La Ciencia contra la Fatiga</strong><br><br>\'95 \u55356 \u57335 \u65039  <strong>Titular:</strong> El enemigo silencioso del vuelo transoce\'e1nico.<br>\'95 \u55357 \u56764 \u65039  <strong>Visual:</strong> Carrusel educativo. Foto elegante de cabina nocturna seguida de gr\'e1ficos del ritmo circadiano.<br>\'95 \u55358 \u56589  <strong>Mensaje:</strong> La Hipoxia Intermitente acelera la recuperaci\'f3n celular post-vuelo. Explicamos c\'f3mo no se trata solo de dormir, sino de regenerar la mitocondria.<br><br><strong>\u55356 \u57263  Concepto 2: Eficiencia AESA</strong><br><br>\'95 \u55356 \u57335 \u65039  <strong>Titular:</strong> Tu Certificado M\'e9dico Clase 1, sin perder el d\'eda.<br>\'95 \u55357 \u56764 \u65039  <strong>Visual:</strong> Video din\'e1mico estilo 'POV' entrando a Conffidence Medical y saliendo con el certificado.<br>\'95 \u55358 \u56589  <strong>Mensaje:</strong> Entendemos el valor de tu tiempo de descanso. Circuito m\'e9dico optimizado y dise\'f1ado para la tripulaci\'f3n."\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 param1\cf8 \strokec8 .\cf5 \strokec5 includes\cf8 \strokec8 (\cf9 \strokec9 'Capilar'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             response \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "<strong>\uc0\u55356 \u57263  Concepto 1: Precisi\'f3n Zafiro</strong><br><br>\'95 \u55356 \u57335 \u65039  <strong>Titular:</strong> Por qu\'e9 la herramienta importa: FUE Zafiro.<br>\'95 \u55357 \u56764 \u65039  <strong>Visual:</strong> Macro fotograf\'eda limpia y cl\'ednica de la herramienta Zafiro frente a la luz.<br>\'95 \u55358 \u56589  <strong>Mensaje:</strong> Menor trauma tisular, mayor densidad de implantaci\'f3n y un postoperatorio indoloroso. La diferencia entre un injerto com\'fan y la excelencia m\'e9dica.<br><br><strong>\u55356 \u57263  Concepto 2: El poder de los Exosomas</strong><br><br>\'95 \u55356 \u57335 \u65039  <strong>Titular:</strong> El futuro capilar es la regeneraci\'f3n celular.<br>\'95 \u55357 \u56764 \u65039  <strong>Visual:</strong> Animaci\'f3n 3D m\'e9dica (o gr\'e1fico minimalista) del fol\'edculo absorbiendo nutrientes.<br>\'95 \u55358 \u56589  <strong>Mensaje:</strong> No solo trasplantamos; preparamos el terreno biol\'f3gico. Los exosomas aumentan radicalmente la supervivencia folicular."\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             response \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "<strong>\uc0\u55356 \u57263  Concepto 1: El Mapa de tu Salud</strong><br><br>\'95 \u55356 \u57335 \u65039  <strong>Titular:</strong> Tu ADN es nuestro punto de partida.<br>\'95 \u55357 \u56764 \u65039  <strong>Visual:</strong> Retrato corporativo de un ejecutivo transmitiendo seguridad, superpuesto sutilmente con datos m\'e9dicos.<br>\'95 \u55358 \u56589  <strong>Mensaje:</strong> El An\'e1lisis del Exoma Completo (WES) nos permite dise\'f1ar protocolos preventivos 100% personalizados.<br><br><strong>\u55356 \u57263  Concepto 2: Entrenamiento Celular</strong><br><br>\'95 \u55356 \u57335 \u65039  <strong>Titular:</strong> La altitud de la monta\'f1a, en el centro de Madrid.<br>\'95 \u55357 \u56764 \u65039  <strong>Visual:</strong> Cliente en sala premium usando la mascarilla de Hipoxia Intermitente de Conffidence Medical.<br>\'95 \u55358 \u56589  <strong>Mensaje:</strong> Mejora tu VO2 Max, reduce el estr\'e9s oxidativo y potencia tu energ\'eda para los retos del d\'eda a d\'eda."\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 type \cf8 \strokec8 ===\cf5 \strokec5  \cf9 \strokec9 'caption'\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf10 \strokec10 // Generar Copy basado en el tema y el tono\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 const\cf5 \strokec5  topic \cf8 \strokec8 =\cf5 \strokec5  param1 \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 "Innovaci\'f3n M\'e9dica"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 const\cf5 \strokec5  isLinkedIn \cf8 \strokec8 =\cf5 \strokec5  param2\cf8 \strokec8 .\cf5 \strokec5 includes\cf8 \strokec8 (\cf9 \strokec9 'LinkedIn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cb1 \
+\cb3                         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 isLinkedIn\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             response \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `<strong>Innovaci\'f3n y Rendimiento Cl\'ednico: \cf8 \strokec8 $\{\cf5 \strokec5 topic\cf8 \strokec8 \}\cf9 \strokec9 </strong>\\n\\nEn la intersecci\'f3n entre la medicina avanzada y el alto rendimiento profesional, la gesti\'f3n basada en la evidencia cient\'edfica es fundamental.\\n\\nHoy en la junta m\'e9dica de Conffidence Medical analizamos el impacto y los protocolos de: <strong>\cf8 \strokec8 $\{\cf5 \strokec5 topic\cf8 \strokec8 \}\cf9 \strokec9 </strong>.\\n\\nLos \'faltimos ensayos cl\'ednicos nos demuestran que la integraci\'f3n de terapias regenerativas y preventivas no solo mitiga el desgaste biol\'f3gico, sino que optimiza la respuesta celular a largo plazo. Nuestro circuito m\'e9dico est\'e1 dise\'f1ado espec\'edficamente para perfiles exigentes, tripulaciones y ejecutivos que no pueden permitirse comprometer su rendimiento.\\n\\nLa medicina predictiva no es el futuro; es el est\'e1ndar de hoy.\\n\\n\uc0\u55357 \u56553  Si lideras equipos, perteneces al sector aeron\'e1utico o buscas asegurar tu aptitud profesional a largo plazo, cont\'e1ctanos a trav\'e9s de nuestra web para una auditor\'eda m\'e9dica integral.\\n\\n#MedicinaAeronautica #Biohacking #ConffidenceMedical #AltoRendimiento #MedicinaPreventiva`\cf8 \strokec8 .\cf5 \strokec5 replace\cf8 \strokec8 (\cf15 \strokec15 /\\n/\cf12 \strokec12 g\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 '<br>'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             response \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\uc0\u10024  <strong>Redefiniendo tu bienestar: \cf8 \strokec8 $\{\cf5 \strokec5 topic\cf8 \strokec8 \}\cf9 \strokec9 </strong>\\n\\n\'bfSab\'edas que tu cuerpo tiene una capacidad de regeneraci\'f3n extraordinaria si le damos las herramientas cient\'edficas correctas?\\n\\nHoy queremos hablarte de algo que nos pregunt\'e1is much\'edsimo en consulta: <strong>\cf8 \strokec8 $\{\cf5 \strokec5 topic\cf8 \strokec8 \}\cf9 \strokec9 </strong>.\\n\\nEn Conffidence Medical creemos que el verdadero rendimiento y la est\'e9tica nacen de la salud interna. No se trata solo de verse bien, se trata de recuperar la confianza, la vitalidad y sentir la m\'e1xima energ\'eda en tu d\'eda a d\'eda. \\n\\nNuestro equipo m\'e9dico dise\'f1a cada paso de tu tratamiento con tecnolog\'eda de vanguardia y un enfoque 100% riguroso.\\n\\nPorque mereces encontrar tu mejor versi\'f3n. \uc0\u55358 \u56589 \\n\\n\u55357 \u56391  \'bfTienes dudas sobre este tratamiento? D\'e9janos un comentario o env\'edanos un Mensaje Directo para agendar tu valoraci\'f3n personalizada en Madrid.\\n\\n#TrasplanteCapilar #SaludYBienestar #Longevidad #ConffidenceMedicalMadrid #MedicinaEstetica`\cf8 \strokec8 .\cf5 \strokec5 replace\cf8 \strokec8 (\cf15 \strokec15 /\\n/\cf12 \strokec12 g\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 '<br>'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     resolve\cf8 \strokec8 (\cf5 \strokec5 response\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \},\cf5 \strokec5  \cf14 \strokec14 1800\cf8 \strokec8 );\cf5 \strokec5  \cf10 \strokec10 // Simulamos 1.8 segundos de "pensamiento de la IA"\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- 4. EVENTOS DE LA INTERFAZ DE IA ---\cf5 \cb1 \strokec5 \
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-generate-ideas'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  target \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-target'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  outputEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-ideas-output'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  loadingEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-ideas-loading'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             outputEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'flex'\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 // Tailwind flex fix\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 // Llamada al motor simulado\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  responseText \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  simulateAIResponse\cf8 \strokec8 (\cf9 \strokec9 'ideas'\cf8 \strokec8 ,\cf5 \strokec5  target\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             outputEl\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  responseText\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             outputEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'btn-write-caption'\cf8 \strokec8 ).\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  topic \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-topic'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  tone \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-tone'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  outputEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-caption-output'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  loadingEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'ia-caption-loading'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 topic\cf8 \strokec8 .\cf5 \strokec5 trim\cf8 \strokec8 ())\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 outputEl\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "<span class='text-red-500'>Por favor, indica un tema o tratamiento para redactar el texto.</span>"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 outputEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             outputEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'flex'\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 // Tailwind flex fix\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf10 \strokec10 // Llamada al motor simulado\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  responseText \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  simulateAIResponse\cf8 \strokec8 (\cf9 \strokec9 'caption'\cf8 \strokec8 ,\cf5 \strokec5  topic\cf8 \strokec8 ,\cf5 \strokec5  tone\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingEl\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             outputEl\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  responseText\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             outputEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 body\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 html\cf6 \strokec6 >}
